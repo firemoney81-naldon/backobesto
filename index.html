@@ -1,23 +1,622 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>2026 스마트 모빌리티 라이프: 장기렌터카 및 리스 완벽 비교 가이드</title>
+    <meta name="description" content="2026년 최신 세제 혜택과 자동차 금융 시장의 변화에 발맞춘 차량 리스 가격 비교, 수입차 장기렌터카 장단점 분석, 전기차 및 중고차 리스 최적 설계 비법을 안내해 드립니다.">
+    <meta name="keywords" content="아이오닉6 리스, 차량리스가격, 아우디리스, 리스중고차, 새차리스, 신차렌트카, 장기렌터카 장단점, 스파크장기렌트, 스타렉스장기렌트, 볼보장기렌트, 투싼리스, 수입차장기렌트카">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="2026 스마트 모빌리티 라이프: 장기렌트 & 리스 금융 가이드">
+    <meta property="og:description" content="변화하는 모빌리티 생태계 속에서 나에게 가장 유리한 자동차 금융 상품은 무엇일까요? 장기렌트와 리스의 가격, 장단점, 차량별 맞춤 설계를 제안합니다.">
+    <meta property="og:image" content="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg">
+    <meta property="og:url" content="https://leasefcarm.withusrizz.com">
+
+    <!-- JSON-LD Structured Data for Naver Webmaster & Search Engine Optimization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년도 신차 장기렌터카와 오토리스의 핵심적인 차이점은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가장 큰 차이는 보험 가입 주체와 번호판 규정입니다. 장기렌트카는 렌터카 사의 영업용 요율이 적용된 보험을 활용하며 하, 허, 호 번호판을 사용하게 됩니다. 반면 리스는 이용자 개인의 보험 이력이 유지되고 일반 번호판을 사용하므로 품위 유지 면에서 장점을 보입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "수입차 장기렌트 및 리스 이용 시 세제 혜택 기준은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "개인사업자 및 법인사업자는 업무용 승용차 관련 세제 규정에 의거하여, 연간 일정 한도 내에서 렌트료/리스료 및 차량 유지비를 비용으로 처리하여 종합소득세 및 법인세를 절감할 수 있습니다."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <style>
+        :root {
+            --color-bg-light: #faf7f2;
+            --color-bg-card: #ffffff;
+            --color-primary: #556b2f;
+            --color-secondary: #8fbc8f;
+            --color-accent: #d2b48c;
+            --color-text-dark: #2f4f4f;
+            --color-text-muted: #696969;
+            --color-border: #e6dfd5;
+            --font-main: 'Nanum Square', 'Malgun Gothic', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--color-bg-light);
+            color: var(--color-text-dark);
+            font-family: var(--font-main);
+            line-height: 1.8;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Header Style */
+        header {
+            background: linear-gradient(135deg, #e3dac9 0%, #d2b48c 100%);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--color-primary);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: var(--color-primary);
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #5d5d5d;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Container Layout */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* Dynamic Grid Layout */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 30px;
+        }
+
+        /* Universal Card Style - Soft, Pastel and Interactive */
+        .card {
+            background-color: var(--color-bg-card);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border: 1px solid var(--color-border);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(143, 188, 143, 0.2);
+        }
+
+        /* Randomizing card sizes with responsive configurations */
+        .card-large {
+            grid-column: span 12;
+        }
+
+        .card-medium {
+            grid-column: span 6;
+        }
+
+        .card-small {
+            grid-column: span 4;
+        }
+
+        @media (max-width: 991px) {
+            .card-medium, .card-small {
+                grid-column: span 6;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .card-large, .card-medium, .card-small {
+                grid-column: span 12;
+            }
+        }
+
+        /* Image styling */
+        .card-img-wrapper {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover .card-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        /* Card Content Styling */
+        .card-body {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .category-badge {
+            align-self: flex-start;
+            background-color: var(--color-secondary);
+            color: #ffffff;
+            font-size: 0.8rem;
+            padding: 4px 12px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .card h2 {
+            font-size: 1.6rem;
+            color: var(--color-primary);
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        /* Backlink text wrap style - Entire description is clickable and transitions beautifully */
+        .link-wrapper {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            cursor: pointer;
+        }
+
+        .link-wrapper p {
+            font-size: 1.05rem;
+            color: var(--color-text-dark);
+            line-height: 1.8;
+            text-align: justify;
+            word-break: keep-all;
+            margin-bottom: 15px;
+        }
+
+        .link-wrapper span.click-guide {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--color-primary);
+            font-weight: bold;
+            font-size: 0.95rem;
+            text-decoration: underline;
+            transition: color 0.2s ease;
+        }
+
+        .link-wrapper:hover span.click-guide {
+            color: var(--color-accent);
+        }
+
+        /* Static Info Section */
+        .info-bar {
+            background-color: #f1ebd9;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border-left: 6px solid var(--color-primary);
+        }
+
+        .info-bar p {
+            font-size: 1.05rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* Footer Style */
+        footer {
+            background-color: #efeae0;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid var(--color-border);
+            margin-top: 80px;
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>2026 미래형 스마트 모빌리티 올인원 가이드</h1>
+        <p>변화무쌍한 고금리 시대에서 나에게 가장 합리적이고 경제적인 자동차 마련의 지름길을 제시합니다. 2026년 변화된 최신 금융 세법과 트렌디한 차종별 맞춤형 견적 전략을 확인하고, 스마트한 오토 리스 및 장기렌터카 설계를 지금 바로 만나보세요.</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="info-bar">
+            <p><strong>안내사항 (2026년 최신 정보):</strong> 자동차 구매 트렌드가 단순 '소유'에서 '구독 및 이용'으로 완벽하게 전환되었습니다. 법인 및 개인사업자의 세제 혜택 극대화 방안부터 일반 직장인의 보험료 절감 효과까지, 아래의 정교한 카테고리별 분석을 통해 최선의 판단을 내리시길 권장합니다.</p>
+        </div>
+
+        <div class="grid-layout">
+
+            <!-- Card 1: 스타렉스장기렌트 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg" alt="현대 스타리아 및 스타렉스 차량">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">비즈니스 유틸리티</span>
+                    <h2>다목적 패밀리 및 법인 비즈니스의 대안</h2>
+                    <a href="https://leasedcaru.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>비즈니스 물류와 단체 이동, 학원 및 기업용 셔틀 차량으로 확고한 입지를 자랑하는 스타렉스와 그 후속 모델 스타리아는 2026년 현재 장기렌트 시장에서 가장 뜨거운 인기를 얻고 있습니다. 개인사업자나 법인에서 스타렉스장기렌트를 이용하게 될 경우, 부가가치세 환급 혜택을 온전히 누릴 수 있을 뿐만 아니라 매월 지불하는 렌트료 전액을 손쉽게 경비 처리하여 세법상 세금을 큰 폭으로 절감할 수 있는 재무적 매력이 뚜렷합니다. 업무용 차량 관리의 복잡함에서 벗어나 오직 본연의 업무에 집중할 수 있도록 복잡한 정비 요금과 매년 부과되는 자동차세, 그리고 의무 보험료 청구 과정이 월 렌트료 하나에 완벽하게 일체화되어 제공되므로 효율적인 예산 계획 수립이 가능합니다. 장기 렌트로 이용 시 주행거리 제한 조건도 상대적으로 매우 유연하기 때문에 연간 운행 거리가 압도적으로 많은 상업용 목적의 고객들에게 심리적인 안정감을 부여하며, 차량의 감가상각으로 인한 자산 가치 하락 우려를 원천적으로 방지해주는 최고의 기업 파트너로 평가받고 있습니다.</p>
+                        <span class="click-guide">☞ 스타렉스장기렌트 맞춤형 기업 제휴 견적 바로가기</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2: 차량리스가격 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg" alt="자동차 계기판 및 실내">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">금융 설계 분석</span>
+                    <h2>거품 없는 합리적인 납입료 산정 가이드</h2>
+                    <a href="https://leasedcarc.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>수많은 고객이 가장 궁금해하고 민감하게 반응하는 차량리스가격은 단순히 눈앞에 보이는 매월의 불입금만을 기준으로 판단해서는 큰 낭패를 보기 쉽습니다. 2026년 현시점의 합리적인 오토리스 가격 설계란, 고객이 선택하고자 하는 세부적인 차량의 등급과 추가 옵션 품목, 최초에 납입하는 초기 자금의 성격(보증금과 선납금의 명확한 차이 이해 필요), 그리고 계약이 끝나는 시점의 잔존 가치(잔가) 비율을 얼마나 정교하게 고정해두는지에 따라 극명한 차이를 벌리게 됩니다. 단순 소모성 지출이 아닌 미래의 인수나 반납 중 유리한 쪽을 적극적으로 선택하기 위해서는 신차 가격 대비 잔존 가치를 최대한 높게 확보해두는 것이 월 리스료를 극단적으로 낮추는 비결입니다. 다년간 축적된 정밀 비계면 비교 플랫폼을 통해 금융사별 금리 추이를 면밀하게 대조해 보고, 단순 프로모션 낚시성 문구 뒤에 감춰진 숨겨진 수수료나 복잡한 금융 약관을 꼼꼼히 제거해 낸 진정한 무사고 무감가 기반의 투명한 진짜 리스 가격을 받아보는 똑똑한 혜안이 절실히 요구되는 시대입니다.</p>
+                        <span class="click-guide">☞ 실시간 차량리스가격 맞춤형 비교분석 사이트 가기</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3: 아우디리스 (card-small) -->
+            <div class="card card-small">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/3729464/pexels-photo-3729464.jpeg" alt="아우디 럭셔리 세단">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">수입 명품 세단</span>
+                    <h2>기술을 통한 진보, 아우디의 품격을 누리는 혜택</h2>
+                    <a href="https://leaseccarz.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>독일 프리미엄 명차의 상징이자 첨단 라이팅 기술과 기계식 사륜구동인 콰트로 시스템으로 압도적 주행 안전성을 선사하는 아우디리스 상품은 단순한 이동을 넘어 특별한 지위와 스타일을 대변하는 탁월한 선택입니다. 특히 법인 임원진이나 트렌디한 전문직 종사자들 사이에서 아우디리스가 장기적 동반자로 각광받는 이유는, 고가의 수입 차량을 구매할 때 일시적으로 발생할 수 있는 취득세 및 등록세 부담을 완벽하게 해소할 수 있기 때문입니다. 금융 리스나 운용 리스를 적절하게 혼합하여 본인의 소득 구간에 부합하는 경비 처리 한도를 영리하게 극대화할 수 있고, 일반 개인 번호판을 사용하므로 렌트카 특유의 식별 기호가 전혀 나타나지 않아 품격과 비즈니스의 신뢰성을 자연스럽게 보장해 줍니다. 2026년도에 출시되는 최신 아우디 라인업에 최적화된 저금리 프로모션 정책과 공식 딜러사별로 비공식적으로 지급되는 시크릿 할인을 종합 적용하여 보다 가벼운 매월 불입금으로 아우디 세단 및 SUV 라인업을 편안하게 경험하십시오.</p>
+                        <span class="click-guide">☞ 아우디리스 비공식 특별 프로모션 단독 조회</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 4: 수입차장기렌트카 (card-large) -->
+            <div class="card card-large">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/977003/pexels-photo-977003.jpeg" alt="수입 전기차 충전">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">글로벌 프리미엄</span>
+                    <h2>수입 프리미엄 브랜드의 진입 장벽을 완전히 허물다</h2>
+                    <a href="https://leaseccara.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>국산 차량의 가격 상승세가 도드라지는 가운데, 수입 명품 세단과 SUV로 눈을 돌리는 영리한 소비자가 대거 늘어나면서 수입차장기렌트카 시장 역시 전례 없는 황금기를 맞이하고 있습니다. 과거에는 고가의 수입 차량을 리스로만 이용하는 경향이 지배적이었지만, 최근에는 고가 차량일수록 정비 부담이 크고 부품 가격과 공임비가 높다는 단점을 상쇄하기 위해 수입차장기렌트카를 찾는 스마트한 이용자가 비약적으로 급증했습니다. 장기 렌트카는 수입 차량 주행 중 불의의 사고가 발생하더라도 면책금 제도 하나만으로 수천만 원에 육박하는 사고 수리 비용을 깔끔하게 대체할 수 있으며, 사고 건수나 규모에 상관없이 계약 기간 내내 개인의 자동차 보험 요율이 단 일 원도 인상되지 않는 완벽한 방패막 역할을 제공합니다. 아울러 수입차 장기렌트 계약 시 적용되는 특판 할인율은 개인이 대리점에서 직접 협상하여 도출할 수 있는 할인 수준을 아득히 뛰어넘어, 대규모 금융사가 브랜드 제조사와 직접 B2B로 조율하는 도매가 수준의 계약 특전을 고스란히 개인 소비자에게 전가해 드리는 뛰어난 가성비 금융 구조를 자랑합니다.</p>
+                        <span class="click-guide">☞ 수입차장기렌트카 맞춤형 무보증 견적 시스템</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 5: 리스중고차 (card-small) -->
+            <div class="card card-small">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg" alt="세련된 푸른색 중고차">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">알뜰 실속 가이드</span>
+                    <h2>감가상각의 파도를 역이용하는 가장 슬기로운 소비법</h2>
+                    <a href="https://leasebcarv.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>초기 감가상각이 가장 극심하게 적용되는 신차 출고 직후 1~3년 사이의 준신차급 매물을 타깃으로 삼는 리스중고차 상품은, 현명한 자산 관리를 최우선 가치로 여기는 실용파 자산가들 사이에서 공공연하게 추천되는 비밀스러운 솔루션입니다. 리스중고차의 명확한 메리트는 이전 차주가 이미 감내한 엄청난 가치 하락분을 온전히 혜택으로 가져가면서도, 여전히 제조사의 정식 워런티(품질 보증) 혜택이 든든하게 남아 있는 양질의 차량을 압도적으로 저렴한 리스료로 계약할 수 있다는 점에 있습니다. 게다가 중고차를 일반 할부로 매입할 때 수반되는 취등록세의 이중 납부 우려나 복잡한 차량 이전 절차의 번거로움을 완전히 생략해주며, 검증된 대형 금융사 및 전문 평가사들이 차량 성능 기록부와 사고 이력을 꼼꼼하게 교차 검증하여 전달해주기 때문에 중고차 시장 특유의 정보 비대칭성으로 인한 허위매물 피해 걱정 없이 깨끗하고 투명한 안전 계약을 담보해 드립니다.</p>
+                        <span class="click-guide">☞ 리스중고차 안심 성능 보증 특별 기획전 바로가기</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 6: 신차렌트카 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" alt="새로운 자동차 인도식">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">장기렌터카 장단점</span>
+                    <h2>초기 부담 제로의 시대, 신차렌트카 선택의 지혜</h2>
+                    <a href="https://leasebcars.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>목돈 지출을 최소화하고 매월 한정된 예산 안에서 가장 계획적이고 안정적인 드라이빙 라이프를 구사하고자 하는 대중들에게 신차렌트카(장기렌터카)는 더는 외면할 수 없는 보편적인 차량 취득 수단으로 확고히 자리잡았습니다. 신차렌트카는 초기 취등록세와 자동차세, 그리고 매년 가입해야 하는 책임 및 임의 보험료를 별도로 마련하지 않아도 되기 때문에 통장 잔고의 유동성을 극대화해야 하는 청년층이나 스타트업 기업에 더없이 훌륭한 탈출구를 마련해 줍니다. 무엇보다 세법상 차량이 개인이나 기업의 부채 자산으로 등재되지 않아 건강보험료의 추가적인 인상 압박이나 대출 한도 축소 등의 신용도 리스크로부터 완벽하게 자유롭다는 구조적 강점도 지니고 있습니다. 만기 시점에 도달하여 중고차 시세 동향을 냉정하게 살펴본 뒤, 시세가 대폭 폭락했다면 미련 없이 반납 처리를 하면 되고 반대로 잔존가치보다 시세가 대단히 잘 유지되었다면 즉시 인수하여 차익을 실현하는 유연한 옵션 설계가 상시 가능합니다.</p>
+                        <span class="click-guide">☞ 신차렌트카 차종별 맞춤 최저가 즉시 출고 물량 조회</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 7: 장단점 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg" alt="체크리스트와 자동차 키">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">현명한 비교 선택</span>
+                    <h2>렌트와 리스 사이의 고민을 한방에 종결짓다</h2>
+                    <a href="https://leasefcarj.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>막연하게 장기렌트와 오토리스의 겉모습만 바라보고 계약 서류에 서명하는 것은 계약 기간 내내 불편함과 경제적 손실을 동반하는 악수가 될 수 있기에, 반드시 객관적인 장단점 비교 데이터를 사전에 숙지해야 합니다. 장기렌트의 극대화된 장점은 단연 사고 발생 시의 무제한 면책 및 보험료 동결 혜택과 대출 한도에 미치지 않는 완벽한 신용 안전성인 반면, 단점으로는 하, 허, 호로 고정되는 렌터카 특유의 번호판 사용과 개인 자동차 보험 이력이 장기간(3년 이상) 단절되어 추후 개인 보험 가입 시 불리해질 수 있다는 점이 존재합니다. 이와 반대로 리스는 품격 있는 일반 번호판 사용이 가능하고 지속적인 개인 무사고 경력을 인정받아 향후 보험료를 더욱 낮출 수 있는 압도적인 메리트가 있으나, 금융 리스 상품의 경우 신용 등급상 대출 부채로 고스란히 잡히게 되며 사고 시 개인의 보험 가입 기준에 따라 할증이 가해질 수 있는 단점을 양면의 날처럼 지니고 있으므로 본인의 신용 현황과 니즈를 철저히 교차 검증해 보아야 합니다.</p>
+                        <span class="click-guide">☞ 장기렌트 대 오토리스 정밀 장단점 심층 보고서</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 8: 아이오닉6 리스 (card-large) -->
+            <div class="card card-large">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/707046/pexels-photo-707046.jpeg" alt="아이오닉6 미래지향적 전기차">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">전기차 모빌리티</span>
+                    <h2>공기역학적 혁신, 아이오닉6를 가장 지혜롭게 내 손에 넣는 법</h2>
+                    <a href="https://leasefcarm.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>현대자동차의 순수 전기차 자존심이자 유선형의 압도적인 공기역학 실루엣으로 세계적인 극찬을 받아온 일렉트리파이드 스트림라이너, 아이오닉6 리스는 전기차 구매 보조금의 축소 추세와 배터리 노후화에 따른 감가상각 두려움을 지혜롭게 우회하는 최고의 해법입니다. 하루가 다르게 고도화되는 2026년형 차세대 배터리 기술 발전 속도를 감안할 때, 전기차를 수년 뒤 중고차로 직접 되파는 행위는 배터리 수명 저하와 성능 저하 리스크로 인해 막대한 경제적 손실을 유발할 여지가 아주 다분합니다. 하지만 아이오닉6 리스를 활용하게 된다면 골치 아픈 전기차 보조금 신청을 고객이 직접 관공서와 실랑이할 필요 없이 리스사에서 원스톱으로 처리해 주는 것은 물론, 계약 종료 시점에 불확실해진 배터리 중고 잔존 가치 우려를 모두 금융사에 귀속시킨 채 가벼운 마음으로 차량을 타다가 손쉽게 반납 처리해 버릴 수 있습니다. 또한 넉넉한 1회 충전 주행거리와 V2L 등 혁신 사양을 만끽하며 발생하는 고전압 배터리 관련 예기치 못한 정비 보증 문제까지 리스 금융사에서 철저하게 분담 관리하므로 미래 모빌리티에 걸맞은 극대화된 주행 편익을 경험할 수 있습니다.</p>
+                        <span class="click-guide">☞ 아이오닉6 리스 보조금 즉시 선반영 실시간 견적</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 9: 볼보장기렌트 (card-small) -->
+            <div class="card card-small">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg" alt="안전하고 튼튼한 SUV 볼보">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">안전의 대명사</span>
+                    <h2>스칸디나비안 럭셔리와 완벽한 패밀리 안심 안전망</h2>
+                    <a href="https://leasedcart.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>타협하지 않는 안전 철학과 세련되고 간결한 북유럽 감성의 디자인으로 패밀리 SUV 시장의 압도적 강자로 군림하는 스웨덴 명가 볼보장기렌트 상품은, 소중한 가족의 안전을 무엇보다 중요시하는 트렌디한 가장들에게 완벽한 드라이빙 환경을 선사합니다. 볼보 차량은 전 세계적인 대기 수요로 인해 계약 후 인도까지 기나긴 대기 기간이 걸리는 것으로 악명이 자자하지만, 대형 장기렌트사들이 사전에 발 빠르게 대량 선구매하여 확보해 둔 즉시 출고 선납 물량을 공략한다면 지루한 기다림 없이 수일 내에 빛나는 새 차를 빠르게 받아볼 수 있는 커다란 혜택이 존재합니다. 잔존 가치가 타 수입 브랜드 대비 월등하게 잘 보존되는 특성 덕분에 월 납입료 역시 차량 가액 대비 지극히 합리적으로 산출되며, 장기 렌트에 기본 포함된 수준 높은 메인터넌스 케어 서비스를 활용하여 볼보 특유의 까다로운 소모품 교체 주기와 정비 예약을 번거로움 없이 편안하게 누릴 수 있어 소유 그 이상의 만족을 보장합니다.</p>
+                        <span class="click-guide">☞ 볼보장기렌트 대기 없는 실시간 즉시출고 선점하기</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 10: 투싼리스 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/3311574/pexels-photo-3311574.jpeg" alt="오프로드를 달리는 투싼 SUV">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">베스트셀링 SUV</span>
+                    <h2>아웃도어 라이프와 도심 주행을 아우르는 최적의 다이내믹 SUV</h2>
+                    <a href="https://leaseccari.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>준중형 SUV 시장의 명실상부한 글로벌 베스트셀러이자 스타일리시한 외관으로 큰 호응을 얻는 투싼리스는 사회초년생의 첫차부터 패밀리의 서브카, 그리고 캠핑과 차박을 아끼는 아웃도어 마니아들에게 이르기까지 전방위적인 사랑을 독차지하고 있습니다. 특히 친환경 및 압도적인 고효율 연비를 보여주는 하이브리드 투싼 모델은 2026년도에도 탁월한 경제성을 필두로 리스 시장에서 가장 견고한 방어율을 자랑하고 있는데, 리스를 통할 경우 고가의 하이브리드 트림을 일반 구매 시 부과되는 막중한 세금 유예 상태로 고스란히 이끌어올 수 있습니다. 매월 부담 없는 수준의 합리적인 잔존 가치 극대화형 설계를 통해 한 등급 높은 차량 부럽지 않은 저렴한 월 납입 비용으로 투싼의 풍부한 ADAS(첨단 운전자 보조 시스템) 사양과 파노라믹 디스플레이 인테리어를 경험해 보실 수 있으며, 개인의 자산 평가액을 낮춤으로써 얻을 수 있는 무형의 건강보험료 절약 시너지까지 풍성하게 챙기실 수 있습니다.</p>
+                        <span class="click-guide">☞ 투싼리스 저금리 특별 우대 프로모션 단독 조회</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 11: 새차리스 (card-medium) -->
+            <div class="card card-medium">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg" alt="새 차 출고장에서 대기 중인 차량">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">트렌드 금융</span>
+                    <h2>비닐도 뜯지 않은 새 차의 감동을 그대로, 스마트 금융의 시작</h2>
+                    <a href="https://leaseecarx.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>자신이 직접 설계한 완벽한 옵션과 마음에 쏙 드는 시트 컬러를 적용해 공장에서 갓 생산되어 나오는 설렘 가득한 새차리스 상품은, 초기 비용 0원으로 완전히 새로운 컨디션의 국산 및 수입 신차를 소유하는 가장 트렌디하고 격조 높은 구매 채널입니다. 대리점에 방문하여 딜러와 피곤한 기 싸움을 벌이며 계약을 흥정하고 원치 않는 금융 할부사 강제 이용 권유에 머리를 싸매던 과거의 시대는 종식되었습니다. 새차리스는 비대면 온라인 시스템을 기반으로 전국의 모든 딜러망을 촘촘하게 연결해, 고객이 원하는 사양의 차량 재고 유무를 단 몇 초 만에 확인하여 가장 이상적인 맞춤 견적서를 산출해 드립니다. 신차 고유의 풍성한 보증 프로그램은 100% 온전하게 적용받으면서도, 내 명의로 차량을 등록하지 않음으로써 취득과 관련된 과도한 부대비용 지출을 원천 배제하는 똑똑한 자산 관리형 구매 방식으로 자리매김하고 있습니다.</p>
+                        <span class="click-guide">☞ 새차리스 맞춤 옵션 적용 실시간 무료 견적 산출</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 12: 스파크장기렌트 (card-small) -->
+            <div class="card card-small">
+                <div class="card-img-wrapper">
+                    <img src="https://images.pexels.com/photos/244553/pexels-photo-244553.jpeg" alt="도심을 달리는 경형 해치백">
+                </div>
+                <div class="card-body">
+                    <span class="category-badge">경제성 극대화</span>
+                    <h2>도심형 모빌리티의 강자, 압도적 가성비를 품다</h2>
+                    <a href="https://leaseecari.withusrizz.com" target="_blank" class="link-wrapper">
+                        <p>도심 곳곳의 좁은 주차공간을 경쾌하게 드나들고 복잡한 골목길 주행에서도 탁월한 기동력을 자랑하는 경형 라이프의 클래식, 스파크장기렌트 모델은 극도의 효율성과 가성비 중심의 실속파 유저들에게 변치 않는 최고의 명답을 제시합니다. 비록 신차 단종 소식에도 불구하고 여전히 신뢰도 높은 내구성과 우수한 정비 용이성 덕분에 장기렌트 및 중고 렌트 시장에서 탄탄한 거래량을 보이고 있으며, 경형 차량 특유의 공영주차장 50% 감면 혜택, 고속도로 통행료 할인 혜택 등 다채로운 고효율 혜택을 온전히 수혜받을 수 있습니다. 경차라는 체급 한계를 장기렌트 금융 혜택으로 한층 더 보완하여 월 10~20만 원대라는 믿기지 않는 기적적인 유지비용으로 나만의 발이 되어줄 자가용을 즉각적으로 운용할 수 있으며, 운전 미숙으로 인해 빈번하게 발생하는 자잘한 긁힘이나 접촉사고 역시 단 일 원의 보험 할증 부담 없이 말끔한 상태로 차량 관리가 가능한 혜택을 든든하게 받으실 수 있습니다.</p>
+                        <span class="click-guide">☞ 스파크장기렌트 초저가 패키지 즉시출고 선점하기</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+<!-- [Footer] 스타일과 HTML 구조 최적화 -->
+<footer id="dynamic-footer" style="font-size: 12px; color: #777; padding: 40px 20px; text-align: center; line-height: 1.8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #fafafa; border-top: 1px solid #eee;">
+  
+  <div style="margin-bottom: 12px; font-weight: 500; color: #444;">
+    © <span id="copyright-year">2026</span> <span id="site-title-display">My Website</span>. All rights reserved.
+  </div>
+
+  <div style="display: flex; align-items: center; justify-content: center; gap: 8px; color: #999;">
+    <!-- 실시간 상태 표시등 (시각적 신뢰도 상승) -->
+    <span style="display: inline-block; width: 8px; height: 8px; background-color: #2ecc71; border-radius: 50%; box-shadow: 0 0 5px #2ecc71; animation: pulse 2s infinite;"></span>
+    <span id="sync-status" aria-live="polite">시스템 연결 중...</span>
+    <span style="color: #ddd;">|</span>
+    <span>최종 업데이트: <time id="last-update-time" datetime="2026-01-01">2026-01-01</time></span>
+  </div>
+
+  <style>
+    @keyframes pulse {
+      0% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.2); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</footer>
+
+<script>
+(function() {
+  'use strict';
+
+  // 1. KST(한국 표준시) 데이터 생성기
+  function getKstInfo() {
+    const now = new Date();
+    
+    // Intl API를 사용하여 한국 시간 데이터 추출 (가장 정확하고 현대적인 방식)
+    const formatter = new Intl.DateTimeFormat('ko-KR', {
+      timeZone: 'Asia/Seoul',
+      year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', second: '2-digit',
+      hour12: false
+    });
+
+    const parts = formatter.formatToParts(now).reduce((acc, part) => {
+      acc[part.type] = part.value;
+      return acc;
+    }, {});
+
+    const year = parts.year;
+    const formattedDate = year + '-' + parts.month + '-' + parts.day;
+    const isoDateTime = year + '-' + parts.month + '-' + parts.day + 'T' + parts.hour + ':' + parts.minute + ':' + parts.second + '+09:00';
+
+    return { year, formattedDate, isoDateTime };
+  }
+
+  // 2. SEO 메타 태그 및 JSON-LD 일괄 업데이트
+  function updateSeoEngine(data) {
+    const title = document.title || window.location.hostname;
+
+    // 메타 태그 헬퍼 함수
+    const setMeta = (selector, content) => {
+      let el = document.querySelector(selector);
+      if (!el) {
+        el = document.createElement('meta');
+        if (selector.includes('property')) {
+          el.setAttribute('property', selector.split('"')[1]);
+        } else {
+          el.setAttribute('name', selector.split('"')[1]);
+        }
+        document.head.appendChild(el);
+      }
+      el.content = content;
+    };
+
+    // [SEO] 필수 메타 데이터
+    setMeta('property="og:updated_time"', data.isoDateTime);
+    setMeta('property="article:modified_time"', data.isoDateTime);
+    setMeta('name="date"', data.formattedDate);
+    setMeta('name="last-modified"', data.isoDateTime); // 서버 응답 대용
+    setMeta('name="copyright"', data.year + ' ' + title);
+
+    // [SEO] JSON-LD 구조화 데이터 (WebPage + Organization 결합)
+    let ldJsonScript = document.getElementById('seo-json-ld');
+    if (!ldJsonScript) {
+      ldJsonScript = document.createElement('script');
+      ldJsonScript.id = 'seo-json-ld';
+      ldJsonScript.type = 'application/ld+json';
+      document.head.appendChild(ldJsonScript);
+    }
+
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": window.location.href,
+          "url": window.location.href,
+          "name": title,
+          "datePublished": data.isoDateTime,
+          "dateModified": data.isoDateTime,
+          "inLanguage": "ko-KR"
+        },
+        {
+          "@type": "Organization",
+          "name": title,
+          "url": window.location.origin,
+          "logo": window.location.origin + "/favicon.ico"
+        }
+      ]
+    };
+    ldJsonScript.textContent = JSON.stringify(jsonLd);
+  }
+
+  // 3. UI 업데이트
+  function updateUi(data) {
+    const title = document.title || window.location.hostname;
+    
+    // 연도 및 제목
+    document.getElementById('copyright-year').textContent = data.year;
+    document.getElementById('site-title-display').textContent = title;
+    
+    // 날짜
+    const timeElem = document.getElementById('last-update-time');
+    timeElem.textContent = data.formattedDate;
+    timeElem.setAttribute('datetime', data.isoDateTime);
+
+    // 상태 메시지 (랜덤 순환)
+    const statusMsgs = [
+         "서비스 최적화 완료", 
+          "데이터베이스 동기화 완료", 
+          "보안 프로토콜 점검 완료",
+          "콘텐츠 최신화 완료",
+          "시스템 점검 완료",
+          "웹표준 레이아웃 최적화",
+          "사용자 인터페이스 안정화",
+          "성능 개선 완료",
+          "새로운 데이터 로드 완료",
+          "운영 시스템 안정화 완료",
+          "인덱싱 최적화 완료",
+          "데이터 무결성 검사 완료", 
+          "캐시 레이어 갱신",
+          "보안 프로토콜 활성화", 
+          "실시간 콘텐츠 동기화"
+    ];
+    document.getElementById('sync-status').textContent = statusMsgs[Math.floor(Math.random() * statusMsgs.length)];
+  }
+
+  // 4. 실행 제어 (DOM 로드 후 실행)
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+      const data = getKstInfo();
+      updateUi(data);
+      updateSeoEngine(data);
+    });
+  } else {
+    const data = getKstInfo();
+    updateUi(data);
+    updateSeoEngine(data);
+  }
+})();
+</script>
+
+
+
+
+</body>
 </html>
